@@ -54,5 +54,11 @@ def call_with_retry(fn: Callable[[], T], attempts: int = 4, base_delay: float = 
         except Exception as e:
             raise
             
-    raise NotImplementedError
- 
+# Here, call_with_retry() itself contains a try-except block.
+
+# It calls another function using fn() and handles the exceptions raised by that function.
+
+# Remember this important concept:
+
+# A function can call another function, receive its returned value, or catch an exception raised by that function.
+                                    #Thanks

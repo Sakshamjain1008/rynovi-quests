@@ -5,7 +5,7 @@ Use fake_web.fetch(url) for every request.
 
 Run `python quest.py 3` after each TODO.
 """
-import asyncio  # noqa: F401
+import asyncio  # noqa: F401//
 
 from quests.day03 import fake_web
 

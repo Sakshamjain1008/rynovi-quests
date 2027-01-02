@@ -6,7 +6,7 @@ that pass on the real cart (cart.py) but fail on each buggy copy.
 Read the rules at the top of cart.py, then test them, including the edges.
 Run `python quest.py 5` to see which bugs you've caught.
 """
-import pytest  # noqa: F401
+import pytest  # noqa: F401 //
 
 def test_add_one_item(Cart):
     cart = Cart()
